@@ -8,3 +8,4 @@ open source code build obj(x86、x64) for Delphi；test on Delphi13.2；
 5、opencv
 6、openssl
 7、vulkan-loader
+8、V8
