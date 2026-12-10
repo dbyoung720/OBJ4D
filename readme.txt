@@ -11,3 +11,4 @@ open source code build obj(x86、x64) for Delphi；test on Delphi13.2；
 08、V8
 09、PDFium
 10、zstd
+11、libcss
