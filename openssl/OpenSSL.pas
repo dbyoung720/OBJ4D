@@ -2,7 +2,7 @@ unit OpenSSL;
 //==============================================================================
 // OpenSSL.pas - Delphi 13.2 static-link bindings for OpenSSL 4.x
 //
-// Statically links the MSVC /MT COFF objects produced by build.ps1.
+// Statically links the MSVC /MT COFF objects to Delphi.
 // Supports Win32 (x86) and Win64 (x64), no OpenSSL DLL required.
 //
 
